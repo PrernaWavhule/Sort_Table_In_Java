@@ -1,0 +1,74 @@
+@charset "UTF-8";
+
+body {
+	padding: 0px;
+	margin: 0px;
+}
+
+.data {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+}
+
+table {
+	border-collapse: collapse;
+	width: 100vw;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+td, th {
+	padding: 12px;
+}
+
+th {
+	background-color: #A294F9;
+	cursor: pointer;
+	font-weight: 600;
+}
+
+tbody>tr:nth-child(odd) {
+	background-color: #CDC1FF;
+}
+
+tbody>tr:nth-child(even) {
+	background-color: #E5D9F2;
+}
+
+tbody>tr:nth-child(odd):hover {
+	transform: scale(1.001);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+tbody>tr:nth-child(even):hover {
+	transform: scale(1.001);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.direct {
+	display: flex;
+	justify-content: center;
+	gap: 0.8rem;
+}
+
+a{
+	text-decoration: none;
+	color: #37353E;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
